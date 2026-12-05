@@ -1,0 +1,377 @@
+{
+  "slug": "sunflower-phytoremediation",
+  "root_kind": "poiesis",
+  "local_path": "C:\\github\\poiesis\\sunflower-phytoremediation",
+  "target_github_repo": "https://github.com/qualia-poiesis/sunflower-phytoremediation",
+  "family_id": "manufactured_enclosure_extract_organisms",
+  "batch_wave": "Wave 3 — Domain-Boundary (DOM-AX-1): Move Living/Cultivar Taxa to Eco-Intent & Strip Baked Organisms from Poiesis",
+  "involves_human_beings": true,
+  "domain_boundary_flag": true,
+  "git": {
+    "initialized": false,
+    "commits": 0,
+    "remote_url": "",
+    "on_github_public": false,
+    "dirty_count": 0,
+    "dirty_sample": []
+  },
+  "webizen_website_consumers": [],
+  "deliverables": {
+    "manifest_q42_yaml": true,
+    "n3_count": 2,
+    "shacl_count": 1,
+    "shex_count": 0,
+    "hmc_count": 1,
+    "hmc_details": [
+      {
+        "file": "sunflower-phytoremediation.hmc",
+        "bytes": 4898006,
+        "mib": 4.67,
+        "exceeds_cf_25mib": false,
+        "valid_qbdl": true,
+        "entry_count": 18,
+        "version": 1,
+        "flags": 1,
+        "index_bytes": 7382,
+        "crc32c_hex": "0x1a6736bf"
+      }
+    ],
+    "d10_top_count": 2,
+    "d10_details": [
+      {
+        "file": "sunflower-phytoremediation-pbr.10d",
+        "bytes": 34560,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 70,
+        "triangles": 112,
+        "bbox_min": [
+          -1.88,
+          0.0,
+          -0.8
+        ],
+        "bbox_max": [
+          1.88,
+          1.15,
+          0.8
+        ],
+        "bbox_extents_m": [
+          3.76,
+          1.15,
+          1.6
+        ],
+        "bbox_diagonal_m": 4.245,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.575,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "sunflower-phytoremediation.10d",
+        "bytes": 34560,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 70,
+        "triangles": 112,
+        "bbox_min": [
+          -1.88,
+          0.0,
+          -0.8
+        ],
+        "bbox_max": [
+          1.88,
+          1.15,
+          0.8
+        ],
+        "bbox_extents_m": [
+          3.76,
+          1.15,
+          1.6
+        ],
+        "bbox_diagonal_m": 4.245,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.575,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "lod_count": 3,
+    "q42_files": [
+      "artefact.q42",
+      "index.q42",
+      "sunflower-phytoremediation-gtop.q42"
+    ],
+    "m64_count": 1,
+    "emf_count": 1,
+    "qac_count": 0,
+    "actuation_vibe": true,
+    "claims_dossier": false,
+    "synth_verify_outputs_status": "fail"
+  },
+  "vibe_metrics": {
+    "primary_vibe": "sunflower-phytoremediation.vibe",
+    "bytes": 15558,
+    "invoke_count": 34,
+    "distinct_morphisms": [
+      "hypermedia.electromagnetics.compile_emf",
+      "hypermedia.electromagnetics.render_spectral_slice",
+      "hypermedia.geodesy.compile_m64",
+      "hypermedia.kinetics.bind_skin_and_morphs",
+      "hypermedia.kinetics.compile_skl2_rig",
+      "hypermedia.kinetics.evaluate_nla_channelbag",
+      "hypermedia.kinetics.interpolate_motor_fti",
+      "hypermedia.kinetics.solve_two_bone_ik",
+      "hypermedia.kinetics.step_cartoon_kinetics",
+      "hypermedia.kinetics.step_island_xpbd",
+      "hypermedia.manifold.compile_10d_pbr",
+      "hypermedia.manifold.loft",
+      "hypermedia.manifold.simplify",
+      "hypermedia.manifold.sweep_assembly_profile",
+      "hypermedia.radiance.encode_rgba_png",
+      "hypermedia.surface.compile_bsdf_graph",
+      "hypermedia.surface.compute_mikktspace",
+      "hypermedia.surface.pack_pbr_set",
+      "hypermedia.surface.synthesize_maps",
+      "hypermedia.surface.unwrap_slim",
+      "qualia.manifold.compile_ssm1_and_eont_affordances",
+      "qualia.topology.harbour_gtop_geometry_graphs"
+    ]
+  },
+  "ontology_status": {
+    "has_strata_l0_l6": true,
+    "has_l6_quantum_physics": true,
+    "has_coordinates_10d": false,
+    "has_3_delivery_profiles": false,
+    "has_bom_components": false,
+    "has_ports": false,
+    "uses_owl": false,
+    "has_qudt": true,
+    "has_selfhood_agency": false,
+    "has_solid_exit_metadata": false,
+    "colab_high_ram_burst_candidate": true,
+    "recommended_lod_cloud_ontologies": [
+      {
+        "id": "agrovoc",
+        "name": "AGROVOC",
+        "tier": "T2_ArchiveOrOboStep",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 5878468,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "bioportal-ncbitaxon",
+        "name": "NCBI organismal classification",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 4154130,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "artxscienceinternational-wikidata",
+        "name": "Wikidata entry for Art × Science International",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 32,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "dbpedia",
+        "name": "DBpedia",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 9500000000,
+        "human": true,
+        "colab_burst": true
+      }
+    ]
+  },
+  "semantic_spatial_and_boundary_schema": {
+    "has_gtop_in_10d": false,
+    "is_terrain_or_hydrology_substrate": false,
+    "role_summary": "Built-Environment Footprint, Enclosure, Accessibility & Utility-Port Boundary Descriptor — enables automated site placement on terrain, NavMesh stitching, utility network hookup, and civics scripting.",
+    "boundary_and_spatial_contracts": [
+      "**Foundation Footprint, Leveling & Subsurface Interface (`RCC8` + `.m64`):** basal contact polygon at `y = 0.0 m`, max allowable natural ground slope before pier/pad grading (`hermite_corridor_cut_fill`), and subterranean footing/earthing/pipe trench depth.",
+      "**Interior / Verandah / Exterior Topological Enclosure (`verify_cavity_enclosure_witness`):** weatherproof interior room cells, covered threshold/verandah transition zones, and acoustic/thermal insulation boundary.",
+      "**Accessible Circulation & Maintenance Keep-Out Envelopes (`audit_assembly_clearance` + `navigate_funnel_orca`):** wheelchair-accessible `>= 0.92 m` doorway portals, `1.5 m` turning circles, door/shutter swing arcs, and crane/forklift service clearance.",
+      "**Typed Utility & Modular Docking Sockets (`GTOP` `0x0300` 0-cells + `ports:`):** exact 3D socket frames + normals for AC/DC microgrid bus, potable/rainwater supply, greywater/blackwater manifold, synfuel/process pipes, ISO-20 twistlock corners (stacking/butting), and mesh-telemetry backhaul."
+    ],
+    "required_spatial_semantic_upgrade": "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting."
+  },
+  "responsive_ecology_botany_variants_and_foliage": {
+    "q42_interaction_vault": "dist/artefact.q42",
+    "has_responsive_n3_rules": false,
+    "responsive_environment_rules": [
+      "**Responsive Human-Environment & Microgrid/Water Coupling (`N3Logic` in `artefact.q42`):** React declaratively to natural-person proximity/occupancy (threshold lighting, accessible door assist, acoustic damping), weather/environmental fields (rainwater roof-harvest flow into tank `.q42`, solar `.emf` irradiance -> battery SOC, high-wind awning/rotor safehold), and terrain contact (vehicle tire rutting/grass depression)."
+    ],
+    "bookmarks_pinned_count": 0,
+    "has_cached_ala_gbif_json": false,
+    "has_taxonomic_backbone_iris": false,
+    "has_austraits_ala_in_ontology": false,
+    "online_dataset_sources": [],
+    "has_twin_family_variants": false,
+    "has_proc_section_18": true,
+    "uses_single_fixed_seed_bake": false,
+    "variant_and_cohort_specification": "Optional operational state / configuration variants via `IOVR` (`0x0302`) instance overrides (`new`, `weathered`, `deployed`, `stowed`).",
+    "foliage_and_terminal_branching_diagnosis": {
+      "applicable": false
+    },
+    "required_ecology_botany_foliage_upgrades": [
+      "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback)."
+    ]
+  },
+  "kinetics_triggers_macros_and_llm_prep": {
+    "current_skl_in_10d": true,
+    "current_eont_in_10d": true,
+    "current_mrp1_in_10d": false,
+    "actuation_vibe_status": "stub_only",
+    "actuation_vibe_bytes": 949,
+    "has_canonical_event_hooks": false,
+    "rigging_specification": "Architectural & civics mechanism SKL2 rig (`hypermedia.kinetics.compile_skl2_rig`): `foundation_root` (`y=0`), operable `entry_doors` / `accessible_stall_doors` (hinged/sliding with ergonomic clearance), `ventilation_louvers_windows`, active utility rotors/actuators (e.g., windpump rotor+vane, hoist trolley, solar tilt, tap/standpipe), and structural wind-load modal deflection (`HOLO` `0x0306`).",
+    "required_animation_clips": [
+      "idle_ambient_utility_operation",
+      "entry_door_accessible_open_close",
+      "ventilation_or_shade_adjust",
+      "primary_utility_cycle (water draw / solar charge / hoist / market shutter)",
+      "wind_load_structural_harmonic"
+    ],
+    "required_triggers": [
+      "trigger.person_approach_threshold (natural person within 1.8 m -> highlight accessible affordances & door interaction)",
+      "trigger.resource_threshold_alert (potable tank level / battery SOC / greywater capacity -> emit cooperative stewardship notice)",
+      "trigger.community_activity_schedule (civics scenario activation -> transition lighting, shutters, and acoustic ambience)"
+    ],
+    "required_macros": [
+      "macro.open_for_community_use: check SHACL safety/stewardship gate -> unlock & open shutters/doors -> enable utility ports & diegetic HUD",
+      "macro.stewardship_clean_and_secure: cycle wash/sanitation check -> log cooperative contribution in `.q42` -> close shutters -> standby power"
+    ],
+    "tiny_llm_preparation": {
+      "in_scope_now": "Preparation & deterministic interface sealing ONLY (tiny `.p64` model weights remain separate).",
+      "eont_section_17_required": true,
+      "ethogram_ai_tool_projection": "Invoke `qualia.twin.evaluate_ethogram_and_entity_affordance` with `export_ai_tools: true` so every `AffordanceBinaryRecord` (`action_id`, preconditions, state deltas, `animation_clip_id`) exports a deterministic tool/macro descriptor.",
+      "governed_decode_grammar": "Pin stable 64-bit `action_id` & `macro_id` symbols in `ontology/*.n3` so a future tiny `.p64` model (`infer.decode.governed_token_step`) selects only valid, grammar-constrained action/macro IDs — never raw joint floats.",
+      "compact_state_observation": "Expose `summarize_observation(instance_state_64)` in `source/actuation.vibe` emitting <= 16 named semantic slots (< 128 tokens) for tiny-LLM context windows.",
+      "shacl_deontic_firewall": "Gate every LLM-proposed trigger/macro through `shacl_credential_gate` + `deontic_govern` (`qualia-agency.shacl.ttl`) before `QualiaPortal` executes any `SKL2` motor or port mutation."
+    },
+    "required_behavior_upgrades": [
+      "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `949 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_ambient_utility_operation', 'entry_door_accessible_open_close', 'ventilation_or_shade_adjust']`.",
+      "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset."
+    ]
+  },
+  "required_updates": [
+    "**[DOM-AX-1 Strip Baked Living Organisms (`made:*`) -> `AREF` to `eco-intent`]** Keep ONLY the manufactured timber containment frame + drip manifold + 4 hazard posts in `qualia-poiesis`; extract `made:Sunflower*` into `eco-intent/helianthus-annuus` (`ecopunk:domesticationStatus \"selective_breeding_crop\"` + Pb hyperaccumulation `.q42` rules) via `AREF`.",
+    "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting.",
+    "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback).",
+    "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `949 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_ambient_utility_operation', 'entry_door_accessible_open_close', 'ventilation_or_shade_adjust']`.",
+    "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset.",
+    "**[10D Coordinates]** Add `coordinates_10d: [q, v, w, x, y, z, t, alpha, mu, sigma]` in `manifest.q42.yaml`.",
+    "**[Three Delivery Profiles (`FILM` / `GAME` / `TOON`)]** Declare distinct `film`, `open_world_game`, and `cartoon` delivery profiles in `manifest.q42.yaml` (`ID-04`).",
+    "**[Hierarchical Component/Organ BOM]** Populate `components:` (for `poiesis`) or `organs:`/`anatomical_parts:` (for `intenteco`) with distinct part DIDs (`REQ-MADE-001`).",
+    "**[Epistemic Zone & Commons Policy Fix]** Change `epistemic_zone: \"fiction\"` / `fiction: true` to `epistemic_zone: \"reality\"` (`fiction: false`) and declare `licence_policy: \"PermissiveCommons\"`.",
+    "**[Human-Being Ontology Grounding (`involvesHumanBeings: true`)]** Bind operator/occupant/steward affordances and safety/ergonomic clearances to `qualiaDB/core-ontologies/selfhood.n3`, `agency.n3`, and `qualia-agency.shacl.ttl`.",
+    "**[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/sunflower-phytoremediation.git`, and push single clean post-upgrade commit."
+  ],
+  "desirable_updates": [
+    "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",
+    "**[193-Row Deliverable Dossier (`dossier/claims.json`)]** Populate/refresh pinned catalogue `2026-10-24.2` deliverable ledger (`model-completion-claims.md`)."
+  ]
+}
